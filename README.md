@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sakshi 👋
 
-<!--
-**SakshiMore2312/SakshiMore2312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend & Full Stack Developer passionate about scalable systems, AI-driven applications, and cybersecurity.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* FastAPI
+* Django
+* React
+* PostgreSQL
+* MongoDB
+* Redis
+* Docker
+* AWS
+
+## 🔥 Featured Projects
+
+* AIDE — Multi-service platform using FastAPI & PostgreSQL
+* ArthikSetu — AI-powered financial assistance platform
+* AccessGuard++ — Zero Trust biometric security system
+
+## 📫 Connect With Me
+
+* LinkedIn: https://linkedin.com/in/sakshi-more
+* Email: [sakshimore2312@gmail.com](mailto:sakshimore2312@gmail.com)
