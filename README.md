@@ -17,8 +17,13 @@ Backend & Full Stack Developer passionate about scalable systems, AI-driven appl
 ## 🔥 Featured Projects
 
 * AIDE — Multi-service platform using FastAPI & PostgreSQL
+  Live Demo - https://arthiksetu-rouge.vercel.app/
 * ArthikSetu — AI-powered financial assistance platform
 * AccessGuard++ — Zero Trust biometric security system
+
+🌐 Portfolio
+
+🔗 Portfolio Website: https://sakshi-portfolio-omega-roan.vercel.app/
 
 ## 📫 Connect With Me
 
